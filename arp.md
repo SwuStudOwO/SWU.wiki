@@ -1,0 +1,1 @@
+This command displays and modifies the ARP (Address Resolution Protocol) cache, which maps IP addresses to MAC addresses on a local network.
