@@ -1,1 +1,0 @@
-Netsh is a powerful command-line scripting utility that allows you to configure various network settings, including IP addresses, DNS, firewall rules, and more.
