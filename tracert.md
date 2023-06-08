@@ -1,0 +1,1 @@
+Short for "trace route," tracert helps you identify the network path between your computer and a specified destination by displaying a list of intermediate routers along the way.
