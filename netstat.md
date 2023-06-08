@@ -1,1 +1,0 @@
-This command displays active network connections, listening ports, and related network statistics. It's useful for monitoring network activity and identifying potential security issues.
