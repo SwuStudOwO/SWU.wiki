@@ -1,1 +1,1 @@
-This command displays and modifies the ARP (Address Resolution Protocol) cache, which maps IP addresses to MAC addresses on a local network.
+This command displays and modifies the ARP (Address Resolution Protocol) cache, which maps IP addresses to MAC addresses on a local network.[ping](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping).
