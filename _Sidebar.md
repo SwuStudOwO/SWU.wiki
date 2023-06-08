@@ -20,4 +20,4 @@
 
 [tasklist](tasklist)
 
-[taskill](taskill)
+[taskkill](taskkill)
