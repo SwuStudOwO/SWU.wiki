@@ -2,22 +2,22 @@
 
 [Home page](Home)
 
-[ipconfig](Home)
+[ipconfig](ipconfig)
 
-[ping](Home)
+[ping](ping)
 
-[tracert](Home)
+[tracert](tracert)
 
-[netstat](Home)
+[netstat](netstat)
 
-[nslookup](Home)
+[nslookup](nslookup)
 
-[route](Home)
+[route](route)
 
-[arp](Home)
+[arp](arp)
 
-[netsh](Home)
+[netsh](netsh)
 
-[tasklist](Home)
+[tasklist](tasklist)
 
-[taskill](Home)
+[taskill](taskill)
