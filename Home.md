@@ -1,1 +1,2 @@
-Welcome to the SWU wiki!
+The cookies are mine :)
+![](https://i.imgflip.com/1aqlqa.jpg)
