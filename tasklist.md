@@ -1,1 +1,0 @@
-Tasklist displays a list of all running processes on your system, along with their process IDs (PIDs), memory usage, and other information. It's useful for identifying active applications or troubleshooting performance issues.
