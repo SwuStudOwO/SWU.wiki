@@ -1,1 +1,1 @@
-This command displays active network connections, listening ports, and related network statistics. It's useful for monitoring network activity and identifying potential security issues.
+This command displays active network connections, listening ports, and related network statistics. It's useful for monitoring network activity and identifying potential security issues.Detailed description can be found here [ping](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping.
