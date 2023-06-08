@@ -1,1 +1,1 @@
-Nslookup is a command-line tool used for querying the Domain Name System (DNS) to obtain information about domain names, IP addresses, and other DNS records.
+Nslookup is a command-line tool used for querying the Domain Name System (DNS) to obtain information about domain names, IP addresses, and other DNS records.[ping](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping).
