@@ -1,1 +1,0 @@
-Nslookup is a command-line tool used for querying the Domain Name System (DNS) to obtain information about domain names, IP addresses, and other DNS records.
